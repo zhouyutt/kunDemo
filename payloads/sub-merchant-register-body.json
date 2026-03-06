@@ -1,0 +1,98 @@
+{
+  "enterpriseInfo": {
+    "incorporationCertificate": [{"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"}],
+    "employeeNum": "<10",
+    "initialFundingSource": "Business income",
+    "managerSurname": "Zhang",
+    "openAccountPurpose": "Business operation",
+    "managerNameCHS": "三",
+    "industry": "001",
+    "associationRules": [{"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"}],
+    "businessRegistration": [{"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"}],
+    "managerGender": "Male",
+    "managerAuthType": "00000001003",
+    "incorporationCertificateNo": "12345678{{SUFFIX}}",
+    "enterpriseDomain": "https://www.example-{{SUFFIX}}.com",
+    "middleTierShareholders": "No",
+    "subIndustry": "001006",
+    "continuousFundingSource": "Business income",
+    "managerResidenceAddress": "Test Address, Hong Kong",
+    "managerIdCard": "123456789012345678",
+    "establishTime": "2020-01-01",
+    "enterpriseNameCHS": "测试公司{{SUFFIX}}",
+    "businessRegistrationNo": "87654321{{SUFFIX}}",
+    "managerCountry": "HK",
+    "mainBusinessAddress": "Room 1, 1/F, Test Building, Hong Kong",
+    "nnc1": [{"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"}],
+    "incumbency": [{"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"}],
+    "managerIdHolding": [
+      {"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"},
+      {"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"},
+      {"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"}
+    ],
+    "isChangeEnterpriseNameInFiveYears": "No",
+    "businessRegion": ["HK"],
+    "salesVolumeLastyear": "HKD 0-2,500,000",
+    "managerBirthday": "1990-01-01",
+    "managerVerificationType": "idHolding",
+    "managerContactsEmail": "manager+{{SUFFIX}}@example.com",
+    "enterpriseEN": "Test Company Limited {{SUFFIX}}",
+    "managerSurnameCHS": "张",
+    "wealthSource": "Business income",
+    "enterpriseType": "Private limited company",
+    "registerRegion": "HK",
+    "registerAddress": "Room 1, 1/F, Test Building, Hong Kong",
+    "phone": "8521234{{PHONE_SUFFIX}}",
+    "authorizationLetter": [{"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"}],
+    "managerResidenceCountry": "HK",
+    "managerNameEN": "San",
+    "managerCertificateTerm": ["2020-01-01", "2030-01-01"],
+    "authenticMaterials": [{"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"}]
+  },
+  "shareholdersInfo": [
+    {
+      "birthday": "1985-01-01",
+      "residenceCountry": "HK",
+      "country": "HK",
+      "nameCHS": "四",
+      "gender": "Male",
+      "idCard": "123456789012345678",
+      "certificateTerm": ["2020-01-01", "2030-01-01"],
+      "shareholdingRatio": "100",
+      "surname": "Li",
+      "idHolding": [
+        {"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"},
+        {"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"},
+        {"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"}
+      ],
+      "verificationType": "idHolding",
+      "authType": "00000001003",
+      "surnameCHS": "李",
+      "residenceAddress": "Test Address, Hong Kong",
+      "nameEN": "Li"
+    }
+  ],
+  "directorInfo": [
+    {
+      "birthday": "1980-01-01",
+      "residenceCountry": "HK",
+      "country": "HK",
+      "nameCHS": "五",
+      "gender": "Male",
+      "idCard": "123456789012345678",
+      "certificateTerm": ["2020-01-01", "2030-01-01"],
+      "surname": "Wang",
+      "idHolding": [
+        {"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"},
+        {"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"},
+        {"path": "https://imgqa.kun.global/kun-api/d1e027aa03de455594ebaf88b3e5f7ce.png"}
+      ],
+      "verificationType": "idHolding",
+      "authType": "00000001003",
+      "surnameCHS": "王",
+      "residenceAddress": "Test Address, Hong Kong",
+      "nameEN": "Wang"
+    }
+  ],
+  "requestNo": "{{REQUEST_NO}}"
+}
